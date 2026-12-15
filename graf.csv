@@ -1,0 +1,12 @@
+# Ukázková síť (ilustrační údaje)
+M;Pardubice;92000
+M;Chrudim;23000
+M;Hradec Kralove;94000
+M;Holice;6600
+M;Prelouc;10000
+K;Pardubice;Chrudim;37;I
+K;Pardubice;Hradec Kralove;37;I
+K;Pardubice;Holice;36;I
+K;Chrudim;Holice;17;I
+K;Hradec Kralove;Holice;35;I
+K;Pardubice;Prelouc;2;I
